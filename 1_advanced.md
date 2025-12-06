@@ -15,7 +15,17 @@ long_hair -short_hair
 
 ---
 
-### Pseudotags
+## Live suggestions
+
+DAVbooru offers live suggestions for tags as you type them in any input that accepts tags. This can help you find the tags you're looking for more easily. The suggestions will pop up after 0.5s of idling, and pressing `Tab` will select the first suggestion.
+
+### Tag abbreviations
+
+Live suggestions also offer tag abbreviations to make typing tags faster. For tags with long names consisting of multiple words, you can use the first letter of each underscore-separated word as an abbreviation. For example, `very_long_tag` can be abbreviated as `vlt`. The live suggestions will show the matching tag, after which you can press `Tab` to autocomplete it.
+
+---
+
+## Pseudotags
 
 Pseudotags are tags that can only be used in search queries and are not stored in the database. They are used to modify the search query in some way. These are limited to one of a given type per query and can't be negated. Currently DAVbooru offers the following pseudotags:
 
@@ -56,7 +66,7 @@ Examples:
 
 ---
 
-### Examples
+## Examples
 
 Combine tags, pseudotags and negations to get more specific results.
 

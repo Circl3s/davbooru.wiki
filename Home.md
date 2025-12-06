@@ -1,6 +1,6 @@
 # Using the Wiki
 
-By default, when launching DAVbooru for the first time, it will download the default wiki articles from [GitHub](https://github.com/Circl3s/davbooru/wiki) into the `public/articles/default` directory. You can then edit them as you see fit, or delete them and create your own. Best practice is to create custom wiki articles in the `public/articles` directory, and leave the default articles in the `public/articles/default` directory, letting you update or redownload them with the `--update-wiki` flag.
+By default, when launching DAVbooru for the first time, it will download the default wiki articles from [GitHub](https://github.com/Circl3s/davbooru/wiki) into the `public/articles/default` directory. You can then edit them as you see fit, or delete them and create your own. Best practice is to create custom wiki articles in the `public/articles` directory, and leave the default articles in the `public/articles/default` directory, letting you redownload them by deleting the directory.
 
 ## Formatting
 
