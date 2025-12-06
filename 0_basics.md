@@ -50,7 +50,7 @@ _Be mindful of changing devices or clearing cache, as these favourites will be l
 
 ### Wiki
 
-Here you can learn the intricacies of DAVbooru, as well as this currecnt deployment, as the wiki articles can be modified, deleted and created by anyone who has access to the machine the site runs on.
+Here you can learn the intricacies of DAVbooru, as well as this current deployment, as the wiki articles can be modified, deleted and created by anyone who has access to the machine the site runs on.
 
 ---
 
