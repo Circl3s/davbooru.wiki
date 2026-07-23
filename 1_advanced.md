@@ -41,7 +41,9 @@ Pseudotags are tags that can only be used in search queries and are not stored i
 This tag is used to sort the search results. You have to specify the sorting type after the colon, and optional order (ascending or descending) after another colon - descending is the default. It supports following sorting types:
 
 - `id`, `id:asc`, `id:desc` (default, by post ID), `id:around:X`
+  - alternatively you can use `newest`, `oldest`, which are the same as `id:desc` and `id:asc` respectively
 - `score`, `score:asc`, `score:desc`, or `kudos`, `kudos:asc`, `kudos:desc` (by post score)
+- `updated`, `updated:asc`, `updated:desc`, or `modified`, `modified:asc`, `modified:desc` 
 - `random` (random order)
 
 Examples:
