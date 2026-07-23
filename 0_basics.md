@@ -17,6 +17,8 @@ In this view you can freely browse and search through all indexed media arranged
 - its score
 - its filename and path 
 - albums it belongs in
+- when it was indexed
+- when it was last modified
 - its thumbnail
 - options to favourite, delete and grant score
 - if there is a duplicate file _(if the WebDAV server generates ETags appropriately)_
